@@ -1,4 +1,4 @@
-# **Welcome to the BovTB-nf wiki!**
+**Welcome to the BovTB-nf wiki!**
 
 ![Workflow](https://www.dropbox.com/s/3rshtezkolac6ig/BovTB-nf.pdf?dl=0)
 
