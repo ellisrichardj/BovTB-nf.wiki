@@ -1,0 +1,11 @@
+# **Welcome to the BovTB-nf wiki!**
+
+![Workflow](https://www.dropbox.com/s/3rshtezkolac6ig/BovTB-nf.pdf?dl=0)
+
+Options
+
+--reads   specify location and regex for alternate location of paired end illumina data
+
+--lowmem  use to pass '--memory-mapping' option to kraken2 when memory is less than 16GB
+
+
